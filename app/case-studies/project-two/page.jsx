@@ -12,13 +12,13 @@ export default function TransferHubCaseStudy() {
       <nav className="sticky top-0 z-50 backdrop-blur-md bg-platinum/80 border-b border-oxford/10 px-6 py-5">
         <div className="max-w-6xl mx-auto flex justify-between items-center">
           <Link 
-            href="/" 
+            href="#work"
             className="text-xs font-mono text-oxford/70 hover:text-bluebell transition-colors flex items-center gap-2 tracking-wider uppercase font-medium"
           >
-            ← Home
+            ←
           </Link>
           <span className="text-xs font-mono text-dusty uppercase tracking-widest hidden sm:inline">
-            Emerson Transfer Hub
+            Transfer Hub
           </span>
         </div>
       </nav>

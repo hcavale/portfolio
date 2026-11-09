@@ -30,12 +30,6 @@ export default function Home() {
 
         {/* NAV LINKS RIGHT */}
         <nav className="flex items-center gap-6 md:gap-10 font-sans text-sm md:text-base text-ink/80 tracking-wide">
-          <Link 
-            href="/" 
-            className="hover:text-oxford transition-colors duration-200"
-          >
-            Home
-          </Link>
           <a 
             href="#work" 
             className="hover:text-oxford transition-colors duration-200"
@@ -66,7 +60,7 @@ export default function Home() {
           
           {/* HEADING*/}
           <h1 className="text-4xl md:text-6xl font-normal tracking-tight text-oxford leading-tight flex flex-wrap items-center justify-center gap-3 md:gap-4">
-            <span>Hi,I'm Harsheta!</span>
+            <span>Hi, I'm Harsheta!</span>
           </h1>
 
           {/* CUSTOMER-FOCUSED CENTERED DESCRIPTION */}
@@ -159,7 +153,7 @@ export default function Home() {
                 </div>
 
                 <h3 className="text-xl font-medium text-oxford group-hover:text-bluebell transition-colors flex items-center justify-between">
-                  <span>Emerson Transfer Hub</span>
+                  <span>Transfer Hub</span>
                   <span className="text-xs font-mono text-dusty group-hover:text-bluebell font-normal">Read →</span>
                 </h3>
 

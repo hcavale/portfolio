@@ -26,9 +26,6 @@ export default function About() {
         </Link>
 
         <nav className="flex items-center gap-6 md:gap-10 font-sans text-sm md:text-base text-ink/80 tracking-wide">
-          <Link href="/" className="hover:text-oxford transition-colors duration-200">
-            Home
-          </Link>
           <Link href="/#work" className="hover:text-oxford transition-colors duration-200">
             Case Studies
           </Link>
@@ -57,24 +54,24 @@ export default function About() {
             </span>
 
             <h1 className="text-3xl md:text-5xl font-normal tracking-tight text-oxford leading-tight">
-              I’m Harsheta, a lead product and interaction designer.
+              I’m Harsheta, a lead product designer and enterprise systems strategist.
             </h1>
 
             <div className="space-y-4 text-sm md:text-base text-ink/80 leading-relaxed font-light">
               <p>
-              Backed by a background in Computer Science, I design high-impact user experiences for complex, technical ecosystems—including life sciences, cloud architecture, and embedded hardware.
+                Specializing in life sciences, cloud architecture, and embedded hardware, I translate complex technical constraints into intuitive, high-impact user experiences that reduce friction and drive measurable product value.
               </p>
 
               <p>
-              Currently leading flagship UX initiatives at Emerson Process Management, I translate complex backend engineering constraints into intuitive, operator-first workflows. I specialize in bridging engineering and design, standardizing application interoperability, and embedding AI tools like Claude Design and Figma Make directly into the product lifecycle.
+                Currently at Emerson Process Management, I lead UX for flagship products while championing AI-integrated workflows with tools like Claude Design and Figma Make.
               </p>
 
               <p>
-                Outside of design, I enjoy traveling to new places, hiking outdoors, and embroidering.
+                Outside of design, I enjoy traveling to new places, hiking outdoors, embroidering, and soccer.
               </p>
 
               <p className="pt-2 font-normal text-oxford">
-                I would love to connect with you!
+                I love meeting new people, so feel free to connect!
               </p>
             </div>
 
@@ -102,17 +99,25 @@ export default function About() {
             </div>
           </div>
 
-          {/* RIGHT COLUMN: PORTRAIT PHOTO */}
-          <div className="md:col-span-5 flex justify-center md:justify-end">
-            <div className="relative w-full max-w-md aspect-[4/5] rounded-3xl overflow-hidden bg-oxford/5 border border-oxford/10 shadow-sm">
-              <img 
-                src={getImg('/images/about-portrait.jpg')} 
-                alt="Harsheta Cavale" 
-                className="w-full h-full object-cover"
-                onError={(e) => {
-                  e.currentTarget.style.display = 'none';
-                }}
-              />
+          {/* RIGHT COLUMN: CIRCULAR PORTRAIT WITH OFFSET BACKDROP CIRCLE */}
+          <div className="md:col-span-5 flex justify-center md:justify-end py-6">
+            <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 my-4">
+              
+              {/* OFFSET BACKDROP SHAPE (Top-Right Circle) */}
+              <div className="absolute -top-4 -right-4 w-full h-full rounded-full bg-oxford/15 sm:bg-oxford/20" />
+
+              {/* MAIN FOREGROUND CIRCULAR PORTRAIT */}
+              <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-platinum bg-platinum shadow-md z-10">
+                <img 
+                  src={getImg('/images/about-portrait.jpg')} 
+                  alt="Harsheta Cavale" 
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none';
+                  }}
+                />
+              </div>
+
             </div>
           </div>
 
